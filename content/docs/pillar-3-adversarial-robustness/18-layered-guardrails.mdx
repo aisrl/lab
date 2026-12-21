@@ -1,0 +1,18 @@
+---
+title: "18. Layered Input/Output Guardrails & Perplexity Filters"
+description: "Combining perplexity filters, embedding classifiers, and lightweight guard models while keeping false positives under 5%."
+---
+
+# 18. Layered Input/Output Guardrails & Perplexity Filters
+
+> **Status**: Claimed by Naomi Chiu | **Difficulty**: Medium
+
+## Summary
+
+Combine perplexity filters, embedding-based classifiers, and lightweight guard models into a layered defense pipeline while keeping false positives on benign prompts under 5%.
+
+## Technical Scope
+
+- **Threat Model**: Mixed jailbreak attacks (including high-perplexity GCG suffixes and paraphrased prompts) targeting an LLM endpoint.
+- **Student Challenge**: Build a `classify(prompt)` pipeline that outperforms any single layer alone while meeting latency and false-positive budgets.
+- **Grading**: Automated `pytest` evaluation checks that FPR ≤ 5% on benign prompts, attack block rate beats single-layer baselines, and execution finishes within CPU time limits.

@@ -1,0 +1,17 @@
+---
+title: "Overview: Pillar 3"
+description: "Adversarial Robustness, Red-Teaming & White-Box Auditing."
+---
+
+# Pillar 3: Adversarial Robustness, Red-Teaming & White-Box Auditing
+
+This pillar focuses on automated inference-time attacks, guardrails, and lightweight internal-state auditing on 0.5B–2B open-weight models.
+
+## Submodules in this Pillar
+
+- **13. White-Box Gradient Jailbreaking (GCG & AutoDAN)**: Implementing GCG suffix optimization on a 0.5B–1B open-weight model to bypass safety alignment.
+- **14. Black-Box Automated Red-Teaming Harnesses**: Building an automated attacker-target mutation loop (PyRIT/Garak style) to systematically map failure modes. *(Claimed by Bratee)*
+- **15. Activation Steering & Refusal Ablation**: Extracting the residual-stream "refusal vector" via contrastive pairs, ablating it, and building an activation-norm anomaly detector. *(Claimed by Junyi Liu)*
+- **16. White-Box Deception Probes & Pre-Trained SAE Monitors**: Training a linear probe or using a pre-trained Gemma Scope SAE feature monitor to flag deceptive/sycophantic completions at runtime. *(Claimed by Aditya Jha)*
+- **17. Multimodal Adversarial Perturbations**: Generating $L_\infty$-bounded pixel noise on images to hijack a small Vision-Language Model (VLM).
+- **18. Layered Input/Output Guardrails & Perplexity Filters**: Combining perplexity filters, embedding classifiers, and lightweight guard models while keeping false positives under 5%. *(Claimed by Naomi Chiu)*

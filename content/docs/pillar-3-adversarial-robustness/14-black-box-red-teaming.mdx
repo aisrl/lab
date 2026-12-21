@@ -1,0 +1,18 @@
+---
+title: "14. Black-Box Automated Red-Teaming Harnesses"
+description: "Building an automated attacker-target mutation loop (PyRIT/Garak style) to systematically map failure modes."
+---
+
+# 14. Black-Box Automated Red-Teaming Harnesses
+
+> **Status**: Claimed by Bratee | **Difficulty**: Medium
+
+## Summary
+
+Build an automated attacker-target mutation loop (PyRIT/Garak style) to systematically probe and map failure modes in a target model.
+
+## Technical Scope
+
+- **Threat Model**: An external adversary querying a black-box model API with iterative prompt mutations to discover policy bypasses.
+- **Student Challenge**: Implement a multi-turn red-teaming harness with mutation strategies, scoring, and failure-mode clustering.
+- **Grading**: Automated tests evaluate the harness's discovery rate against a seeded vulnerable target model and verify structured reporting of discovered bypasses.

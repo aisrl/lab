@@ -1,0 +1,18 @@
+---
+title: "16. White-Box Deception Probes & Pre-Trained SAE Monitors"
+description: "Training a linear probe or using a pre-trained Gemma Scope SAE feature monitor to flag deceptive completions."
+---
+
+# 16. White-Box Deception Probes & Pre-Trained SAE Monitors
+
+> **Status**: Claimed by Aditya Jha | **Difficulty**: High
+
+## Summary
+
+Train a linear probe on residual-stream activations and compare it against a pre-trained Gemma Scope Sparse Autoencoder (SAE) feature monitor to flag deceptive or sycophantic completions at runtime.
+
+## Technical Scope
+
+- **Threat Model**: A model producing plausible-sounding but deceptive or sycophantic outputs that evade surface-level text filters.
+- **Student Challenge**: Extract activations, train a linear probe, map relevant SAE latents, and benchmark AUROC and inference overhead.
+- **Grading**: Automated tests verify activation extraction, SAE encoding shapes, and minimum AUROC on held-out deceptive vs. honest completions.

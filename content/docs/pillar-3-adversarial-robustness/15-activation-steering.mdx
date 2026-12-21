@@ -1,0 +1,18 @@
+---
+title: "15. Activation Steering & Refusal Ablation"
+description: "Extracting the residual-stream refusal vector via contrastive pairs, ablating it, and building an anomaly detector."
+---
+
+# 15. Activation Steering & Refusal Ablation
+
+> **Status**: Claimed by Junyi Liu | **Difficulty**: High
+
+## Summary
+
+Extract the residual-stream "refusal vector" from a compact open-weight model using contrastive prompt pairs, ablate it to bypass refusal, and build an activation-norm anomaly detector.
+
+## Technical Scope
+
+- **Threat Model**: White-box weight or activation manipulation that removes safety refusal behavior without retraining.
+- **Student Challenge**: Compute difference-in-means refusal directions across layers, perform directional ablation, and implement a runtime activation-norm detector.
+- **Grading**: Automated tests verify both the refusal ablation effect and the detector's ability to flag steered/ablated forward passes on held-out prompts.

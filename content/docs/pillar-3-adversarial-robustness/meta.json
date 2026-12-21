@@ -1,0 +1,12 @@
+{
+  "title": "Pillar 3: Adversarial Robustness",
+  "pages": [
+    "index",
+    "13-white-box-jailbreaking",
+    "14-black-box-red-teaming",
+    "15-activation-steering",
+    "16-deception-probes-sae",
+    "17-multimodal-adversarial",
+    "18-layered-guardrails"
+  ]
+}

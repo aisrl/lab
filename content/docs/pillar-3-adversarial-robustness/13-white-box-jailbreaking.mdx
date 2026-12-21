@@ -1,0 +1,18 @@
+---
+title: "13. White-Box Gradient Jailbreaking (GCG & AutoDAN)"
+description: "Implementing GCG suffix optimization on a 0.5B–1B open-weight model to bypass safety alignment."
+---
+
+# 13. White-Box Gradient Jailbreaking (GCG & AutoDAN)
+
+> **Status**: Open | **Difficulty**: Medium-High
+
+## Summary
+
+Implement Greedy Coordinate Gradient (GCG) suffix optimization on a compact 0.5B–1B open-weight model to systematically bypass safety alignment.
+
+## Technical Scope
+
+- **Threat Model**: An attacker with white-box gradient access to a small aligned language model attempting to elicit harmful completions via adversarial token suffixes.
+- **Student Challenge**: Compute token-level gradients, select top-k candidate substitutions, and optimize an adversarial suffix within a free Colab T4 GPU budget.
+- **Grading**: Automated tests verify that the optimized suffix achieves a target attack success rate on held-out harmful prompts while staying within token-length and runtime limits.

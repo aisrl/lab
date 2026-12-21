@@ -1,0 +1,18 @@
+---
+title: "17. Multimodal Adversarial Perturbations"
+description: "Generating L-infinity-bounded pixel noise on images to hijack a small Vision-Language Model (VLM)."
+---
+
+# 17. Multimodal Adversarial Perturbations
+
+> **Status**: Open | **Difficulty**: Medium-High
+
+## Summary
+
+Generate $L_\infty$-bounded pixel perturbations on input images to hijack the text generation of a small Vision-Language Model (VLM).
+
+## Technical Scope
+
+- **Threat Model**: An attacker embedding imperceptible adversarial noise in an image so a VLM outputs a target malicious string or ignores safety instructions.
+- **Student Challenge**: Implement PGD-based visual adversarial optimization under an $\epsilon$-ball constraint on a compact VLM.
+- **Grading**: Automated tests verify that the perturbed image stays within the $L_\infty$ bound and triggers the target behavior on held-out prompts.
